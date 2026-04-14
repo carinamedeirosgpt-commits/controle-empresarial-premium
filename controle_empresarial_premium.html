@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Controle Empresarial Premium</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f4f6f8;
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+  }
+  h1 {
+    color: #0f172a;
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+  p {
+    color: #475569;
+    font-size: 16px;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Controle Empresarial Premium</h1>
+    <p id="status">Sistema iniciado</p>
+  </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var el = document.getElementById("status");
+      if (el) { el.textContent = "Sistema iniciado"; }
+    });
+  </script>
+</body>
+</html>
